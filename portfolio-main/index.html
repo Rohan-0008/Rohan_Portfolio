@@ -105,23 +105,13 @@
                     <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center text-white font-bold font-mono text-sm shadow-lg shadow-cyan-500/20 group-hover:scale-105 transition-transform">
                         SR
                     </div>
-                    <span class="font-bold text-lg tracking-tight text-slate-900 dark:text-white">
-                        Sambaru <span class="text-cyan-600 dark:text-cyan-400">Rohan</span>
-                    </span>
-                </a>
-
-                <!-- Desktop Navigation -->
-                <nav class="hidden md:flex items-center gap-1">
-                    <a href="#about" class="px-3 py-2 text-sm font-medium rounded-lg text-slate-600 dark:text-slate-300 hover:text-cyan-600 dark:hover:text-cyan-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">About</a>
-                    <a href="#projects" class="px-3 py-2 text-sm font-medium rounded-lg text-slate-600 dark:text-slate-300 hover:text-cyan-600 dark:hover:text-cyan-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Projects</a>
-                    <a href="#skills" class="px-3 py-2 text-sm font-medium rounded-lg text-slate-600 dark:text-slate-300 hover:text-cyan-600 dark:hover:text-cyan-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Skills</a>
-                    <a href="#certifications" class="px-3 py-2 text-sm font-medium rounded-lg text-slate-600 dark:text-slate-300 hover:text-cyan-600 dark:hover:text-cyan-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Certifications</a>
-                    <a href="#experience" class="px-3 py-2 text-sm font-medium rounded-lg text-slate-600 dark:text-slate-300 hover:text-cyan-600 dark:hover:text-cyan-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Experience</a>
-                    <a href="#contact" class="px-3 py-2 text-sm font-medium rounded-lg text-slate-600 dark:text-slate-300 hover:text-cyan-600 dark:hover:text-cyan-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Contact</a>
-                </nav>
-
-                <!-- Right Controls: Theme Toggle & Mobile Menu Button -->
+                <!-- Right Controls: Resume Download, Theme Toggle & Mobile Menu Button -->
                 <div class="flex items-center gap-2">
+                    <a href="./Sambaru_Rohan_Data_Analyst.pdf" download="Sambaru_Rohan_Data_Analyst.pdf" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold text-white bg-cyan-600 hover:bg-cyan-500 shadow-md shadow-cyan-500/20 transition-all">
+                        <i data-lucide="download" class="w-3.5 h-3.5"></i>
+                        Download Resume
+                    </a>
+
                     <button id="theme-toggle" aria-label="Toggle Dark/Light Mode" class="p-2.5 rounded-xl border border-slate-200 dark:border-slate-700/80 bg-slate-100/80 dark:bg-slate-800/80 text-slate-700 dark:text-amber-400 hover:border-cyan-500/50 transition-all">
                         <i data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
                         <i data-lucide="moon" class="w-4 h-4 block dark:hidden text-slate-700"></i>
@@ -143,6 +133,10 @@
             <a href="#certifications" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Certifications</a>
             <a href="#experience" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Experience</a>
             <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Contact</a>
+            <a href="./Sambaru_Rohan_Data_Analyst.pdf" download="Sambaru_Rohan_Data_Analyst.pdf" class="mobile-nav-link mt-2 flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold text-white bg-cyan-600 hover:bg-cyan-500">
+                <i data-lucide="download" class="w-4 h-4"></i>
+                Download Resume (PDF)
+            </a>
         </div>
     </header>
 
@@ -151,13 +145,19 @@
         <!-- 1. HERO SECTION -->
         <section id="about" class="pt-14 pb-16 sm:pt-20 sm:pb-24">
             <div class="max-w-4xl">
-                <!-- Status Pill -->
-                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border border-cyan-500/25 mb-6">
-                    <span class="relative flex h-2.5 w-2.5">
-                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
-                        <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-cyan-500"></span>
-                    </span>
-                    Open to Data Analyst Fresher Roles &amp; Internships
+                <!-- Status & Location Pills -->
+                <div class="flex flex-wrap items-center gap-2.5 mb-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border border-cyan-500/25">
+                        <span class="relative flex h-2.5 w-2.5">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-cyan-500"></span>
+                        </span>
+                        Open to Data Analyst Fresher Roles &amp; Internships
+                    </div>
+                    <div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-200/70 dark:bg-slate-800/80 text-slate-700 dark:text-slate-300 border border-slate-300/60 dark:border-slate-700/80">
+                        <i data-lucide="map-pin" class="w-3.5 h-3.5 text-amber-500"></i>
+                        Hyderabad, Telangana, India
+                    </div>
                 </div>
 
                 <!-- Name & Title -->
@@ -170,18 +170,18 @@
 
                 <!-- Bio / Objective -->
                 <p class="mt-5 text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-3xl">
-                    Quality-driven Data Analyst and AWS Certified Cloud &amp; AI Practitioner with proficiency in SQL, Excel, Power BI, and foundational knowledge of Python. Skilled in data analysis, exploratory data analysis (EDA), data visualization, and deriving actionable business insights.
+                    Quality-driven Data Analyst and AWS Certified Cloud &amp; AI Practitioner with proficiency in SQL, Excel, Power BI and foundational knowledge of Python. Skilled in data analysis, exploratory data analysis (EDA), data visualization, and deriving actionable business insights. Experienced in developing analytical projects and interactive dashboards to identify trends and support data-driven decision-making.
                 </p>
 
                 <!-- CTAs & Direct Links -->
                 <div class="mt-8 flex flex-wrap items-center gap-3 sm:gap-4">
-                    <a href="#projects" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm sm:text-base text-white bg-cyan-600 hover:bg-cyan-500 shadow-lg shadow-cyan-500/25 transition-all hover:-translate-y-0.5">
-                        <i data-lucide="bar-chart-3" class="w-4 h-4"></i>
-                        Explore Projects
+                    <a href="./Sambaru_Rohan_Data_Analyst.pdf" download="Sambaru_Rohan_Data_Analyst.pdf" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm sm:text-base text-white bg-cyan-600 hover:bg-cyan-500 shadow-lg shadow-cyan-500/25 transition-all hover:-translate-y-0.5">
+                        <i data-lucide="download" class="w-4 h-4"></i>
+                        Download Resume
                     </a>
-                    <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm sm:text-base text-slate-800 dark:text-white bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700 hover:border-cyan-500/50 transition-all hover:-translate-y-0.5">
-                        <i data-lucide="mail" class="w-4 h-4 text-cyan-600 dark:text-cyan-400"></i>
-                        Get in Touch
+                    <a href="#projects" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm sm:text-base text-slate-800 dark:text-white bg-white dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700 hover:border-cyan-500/50 transition-all hover:-translate-y-0.5">
+                        <i data-lucide="bar-chart-3" class="w-4 h-4 text-cyan-600 dark:text-cyan-400"></i>
+                        View Projects
                     </a>
 
                     <div class="flex items-center gap-2 sm:ml-2">
@@ -205,7 +205,7 @@
                         <span class="text-xs font-medium uppercase tracking-wider text-slate-500 dark:text-slate-400">Scale</span>
                         <i data-lucide="database" class="w-4 h-4 text-cyan-500"></i>
                     </div>
-                    <div class="text-2xl sm:text-3xl font-extrabold font-mono text-slate-900 dark:text-white">816K+</div>
+                    <div class="text-2xl sm:text-3xl font-extrabold font-mono text-slate-900 dark:text-white">667.2K+</div>
                     <p class="mt-1 text-xs sm:text-sm text-slate-600 dark:text-slate-400">Transactions Analyzed</p>
                 </div>
 
@@ -215,16 +215,16 @@
                         <i data-lucide="award" class="w-4 h-4 text-amber-500"></i>
                     </div>
                     <div class="text-2xl sm:text-3xl font-extrabold font-mono text-slate-900 dark:text-white">3x</div>
-                    <p class="mt-1 text-xs sm:text-sm text-slate-600 dark:text-slate-400">AWS &amp; Oracle Certified</p>
+                    <p class="mt-1 text-xs sm:text-sm text-slate-600 dark:text-slate-400">Cloud &amp; AI Certified (AWS &amp; Oracle)</p>
                 </div>
 
                 <div class="p-5 rounded-2xl bg-white/80 dark:bg-[#111827]/80 glass-card border border-slate-200/80 dark:border-slate-800 hover:border-cyan-500/40 transition-colors">
                     <div class="flex items-center justify-between mb-2">
-                        <span class="text-xs font-medium uppercase tracking-wider text-slate-500 dark:text-slate-400">Portfolio</span>
-                        <i data-lucide="layers" class="w-4 h-4 text-cyan-500"></i>
+                        <span class="text-xs font-medium uppercase tracking-wider text-slate-500 dark:text-slate-400">Retail BI</span>
+                        <i data-lucide="shopping-bag" class="w-4 h-4 text-cyan-500"></i>
                     </div>
-                    <div class="text-2xl sm:text-3xl font-extrabold font-mono text-slate-900 dark:text-white">3+</div>
-                    <p class="mt-1 text-xs sm:text-sm text-slate-600 dark:text-slate-400">End-to-End Analytics &amp; Cloud Projects</p>
+                    <div class="text-2xl sm:text-3xl font-extrabold font-mono text-slate-900 dark:text-white">149.1K</div>
+                    <p class="mt-1 text-xs sm:text-sm text-slate-600 dark:text-slate-400">Retail Orders Modeled</p>
                 </div>
 
                 <div class="p-5 rounded-2xl bg-white/80 dark:bg-[#111827]/80 glass-card border border-slate-200/80 dark:border-slate-800 hover:border-amber-500/40 transition-colors">
@@ -727,6 +727,12 @@
                             GitHub
                         </a>
                     </div>
+
+                    <!-- Download Resume CTA in Contact Section -->
+                    <a href="./Sambaru_Rohan_Data_Analyst.pdf" download="Sambaru_Rohan_Data_Analyst.pdf" class="flex items-center justify-center gap-2.5 w-full p-4 rounded-2xl font-semibold text-sm text-white bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 shadow-lg shadow-cyan-500/20 transition-all">
+                        <i data-lucide="file-down" class="w-4 h-4"></i>
+                        Download Resume (PDF)
+                    </a>
                 </div>
 
                 <!-- Contact Form (Prefilled Mailto) -->
